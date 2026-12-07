@@ -1,0 +1,66 @@
+[
+  {
+    "id": 23289,
+    "url": "https://somepomed.org/footcademy-clinical-suites/venoussuite/",
+    "seven_sections": 7,
+    "title": "Venosa y compresión",
+    "errors": [],
+    "passed": true
+  },
+  {
+    "id": 23286,
+    "url": "https://somepomed.org/footcademy-clinical-suites/orthosuite/",
+    "seven_sections": 7,
+    "title": "Plantillas y ortesis",
+    "errors": [],
+    "passed": true
+  },
+  {
+    "id": 23284,
+    "url": "https://somepomed.org/footcademy-clinical-suites/nutritionsuite/",
+    "seven_sections": 7,
+    "title": "Cálculo nutricional",
+    "errors": [],
+    "passed": true
+  },
+  {
+    "id": 23280,
+    "url": "https://somepomed.org/footcademy-clinical-suites/metabolicsuite/",
+    "seven_sections": 7,
+    "title": "Metabolic Suite",
+    "errors": [],
+    "passed": true
+  },
+  {
+    "id": 23272,
+    "url": "https://somepomed.org/footcademy-clinical-suites/diabetic-foot-suite/",
+    "seven_sections": 7,
+    "title": "Pie diabético",
+    "errors": [],
+    "passed": true
+  },
+  {
+    "id": 23270,
+    "url": "https://somepomed.org/footcademy-clinical-suites/burnsuite/",
+    "seven_sections": 7,
+    "title": "Consulta de quemaduras",
+    "errors": [],
+    "passed": true
+  },
+  {
+    "id": 23263,
+    "url": "https://somepomed.org/footcademy-clinical-suites/arterialsuite/",
+    "seven_sections": 7,
+    "title": "Evaluación arterial",
+    "errors": [],
+    "passed": true
+  },
+  {
+    "id": 23239,
+    "url": "https://somepomed.org/footcademy-clinical-suites/",
+    "seven_sections": 7,
+    "title": "Pie diabético",
+    "errors": [],
+    "passed": true
+  }
+]

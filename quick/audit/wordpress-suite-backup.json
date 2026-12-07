@@ -1,0 +1,162 @@
+[
+  {
+    "id": 23289,
+    "title": {
+      "raw": "Venous Suite",
+      "rendered": "Venous Suite"
+    },
+    "slug": "venoussuite",
+    "link": "https://somepomed.org/footcademy-clinical-suites/venoussuite/",
+    "status": "publish",
+    "parent": 23239,
+    "template": "elementor_header_footer",
+    "content": {
+      "raw": "<iframe title=\"Somepomed Diabetic Foot Suite\" src=\"https://somepomed.org/app/Venous Suite.html\" width=\"100%\" height=\"960px\"></iframe>"
+    },
+    "meta": {
+      "_elementor_edit_mode": "",
+      "_elementor_template_type": "wp-page",
+      "_elementor_data": ""
+    }
+  },
+  {
+    "id": 23286,
+    "title": {
+      "raw": "Ortho Suite",
+      "rendered": "Ortho Suite"
+    },
+    "slug": "orthosuite",
+    "link": "https://somepomed.org/footcademy-clinical-suites/orthosuite/",
+    "status": "publish",
+    "parent": 23239,
+    "template": "elementor_header_footer",
+    "content": {
+      "raw": "<iframe title=\"Somepomed Diabetic Foot Suite\" src=\"https://somepomed.org/app/Ortho Suite.html\" width=\"100%\" height=\"960px\"></iframe>"
+    },
+    "meta": {
+      "_elementor_edit_mode": "",
+      "_elementor_template_type": "wp-page",
+      "_elementor_data": ""
+    }
+  },
+  {
+    "id": 23284,
+    "title": {
+      "raw": "Nutrition Suite",
+      "rendered": "Nutrition Suite"
+    },
+    "slug": "nutritionsuite",
+    "link": "https://somepomed.org/footcademy-clinical-suites/nutritionsuite/",
+    "status": "publish",
+    "parent": 23239,
+    "template": "elementor_header_footer",
+    "content": {
+      "raw": "<iframe title=\"Somepomed Diabetic Foot Suite\" src=\"https://somepomed.org/app/Nutrition Suite.html\" width=\"100%\" height=\"960px\"></iframe>"
+    },
+    "meta": {
+      "_elementor_edit_mode": "",
+      "_elementor_template_type": "wp-page",
+      "_elementor_data": ""
+    }
+  },
+  {
+    "id": 23280,
+    "title": {
+      "raw": "Metabolic Suite",
+      "rendered": "Metabolic Suite"
+    },
+    "slug": "metabolicsuite",
+    "link": "https://somepomed.org/footcademy-clinical-suites/metabolicsuite/",
+    "status": "publish",
+    "parent": 23239,
+    "template": "elementor_header_footer",
+    "content": {
+      "raw": "<iframe title=\"Somepomed Diabetic Foot Suite\" src=\"https://somepomed.org/app/Metabolic Suite.html\" width=\"100%\" height=\"800px\"></iframe>"
+    },
+    "meta": {
+      "_elementor_edit_mode": "",
+      "_elementor_template_type": "wp-page",
+      "_elementor_data": ""
+    }
+  },
+  {
+    "id": 23272,
+    "title": {
+      "raw": "Diabetic Foot Suite",
+      "rendered": "Diabetic Foot Suite"
+    },
+    "slug": "diabetic-foot-suite",
+    "link": "https://somepomed.org/footcademy-clinical-suites/diabetic-foot-suite/",
+    "status": "publish",
+    "parent": 23239,
+    "template": "elementor_header_footer",
+    "content": {
+      "raw": "<iframe title=\"Somepomed Diabetic Foot Suite\" src=\"https://somepomed.org/app/Diabetic Foot Suite.html\" width=\"100%\" height=\"960px\"></iframe>"
+    },
+    "meta": {
+      "_elementor_edit_mode": "",
+      "_elementor_template_type": "wp-page",
+      "_elementor_data": ""
+    }
+  },
+  {
+    "id": 23270,
+    "title": {
+      "raw": "Burn Suite",
+      "rendered": "Burn Suite"
+    },
+    "slug": "burnsuite",
+    "link": "https://somepomed.org/footcademy-clinical-suites/burnsuite/",
+    "status": "publish",
+    "parent": 23239,
+    "template": "elementor_header_footer",
+    "content": {
+      "raw": "<iframe title=\"Somepomed Diabetic Foot Suite\" src=\"https://somepomed.org/app/Burn Suite.html\" width=\"100%\" height=\"800px\"></iframe>"
+    },
+    "meta": {
+      "_elementor_edit_mode": "",
+      "_elementor_template_type": "wp-page",
+      "_elementor_data": ""
+    }
+  },
+  {
+    "id": 23263,
+    "title": {
+      "raw": "Arterial Suite",
+      "rendered": "Arterial Suite"
+    },
+    "slug": "arterialsuite",
+    "link": "https://somepomed.org/footcademy-clinical-suites/arterialsuite/",
+    "status": "publish",
+    "parent": 23239,
+    "template": "elementor_header_footer",
+    "content": {
+      "raw": "<iframe title=\"Somepomed Diabetic Foot Suite\" src=\"https://somepomed.org/app/Arterial Suite.html\" width=\"100%\" height=\"800px\"></iframe>"
+    },
+    "meta": {
+      "_elementor_edit_mode": "",
+      "_elementor_template_type": "wp-page",
+      "_elementor_data": ""
+    }
+  },
+  {
+    "id": 23239,
+    "title": {
+      "raw": "FootCademy Clinical Suites",
+      "rendered": "FootCademy Clinical Suites"
+    },
+    "slug": "footcademy-clinical-suites",
+    "link": "https://somepomed.org/footcademy-clinical-suites/",
+    "status": "publish",
+    "parent": 0,
+    "template": "elementor_canvas",
+    "content": {
+      "raw": "<h1 style=\"text-align: center;\">FootCademy Clinical Suites</h1>\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a href=\"https://somepomed.org/footcademy-clinical-suites/arterialsuite/\">\r\n\t\t\t\t\t\t\t<img width=\"1024\" height=\"683\" src=\"https://somepomed.org/wp-content/uploads/2026/01/Arterial-Suite-1024x683.jpeg\" alt=\"\" srcset=\"https://somepomed.org/wp-content/uploads/2026/01/Arterial-Suite-1024x683.jpeg 1024w, https://somepomed.org/wp-content/uploads/2026/01/Arterial-Suite-300x200.jpeg 300w, https://somepomed.org/wp-content/uploads/2026/01/Arterial-Suite-150x100.jpeg 150w, https://somepomed.org/wp-content/uploads/2026/01/Arterial-Suite-768x512.jpeg 768w, https://somepomed.org/wp-content/uploads/2026/01/Arterial-Suite-750x500.jpeg 750w, https://somepomed.org/wp-content/uploads/2026/01/Arterial-Suite-627x418.jpeg 627w, https://somepomed.org/wp-content/uploads/2026/01/Arterial-Suite.jpeg 1536w\" sizes=\"(max-width: 1024px) 100vw, 1024px\" />\t\t\t\t\t\t\t\t</a>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a href=\"https://somepomed.org/footcademy-clinical-suites/burnsuite/\">\r\n\t\t\t\t\t\t\t<img width=\"1024\" height=\"683\" src=\"https://somepomed.org/wp-content/uploads/2026/01/Burn-Suite-1024x683.jpeg\" alt=\"\" srcset=\"https://somepomed.org/wp-content/uploads/2026/01/Burn-Suite-1024x683.jpeg 1024w, https://somepomed.org/wp-content/uploads/2026/01/Burn-Suite-300x200.jpeg 300w, https://somepomed.org/wp-content/uploads/2026/01/Burn-Suite-150x100.jpeg 150w, https://somepomed.org/wp-content/uploads/2026/01/Burn-Suite-768x512.jpeg 768w, https://somepomed.org/wp-content/uploads/2026/01/Burn-Suite-750x500.jpeg 750w, https://somepomed.org/wp-content/uploads/2026/01/Burn-Suite-627x418.jpeg 627w, https://somepomed.org/wp-content/uploads/2026/01/Burn-Suite.jpeg 1536w\" sizes=\"(max-width: 1024px) 100vw, 1024px\" />\t\t\t\t\t\t\t\t</a>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a href=\"https://somepomed.org/footcademy-clinical-suites/diabetic-foot-suite/\">\r\n\t\t\t\t\t\t\t<img width=\"1024\" height=\"683\" src=\"https://somepomed.org/wp-content/uploads/2026/01/DF-Suite-1024x683.jpeg\" alt=\"\" srcset=\"https://somepomed.org/wp-content/uploads/2026/01/DF-Suite-1024x683.jpeg 1024w, https://somepomed.org/wp-content/uploads/2026/01/DF-Suite-300x200.jpeg 300w, https://somepomed.org/wp-content/uploads/2026/01/DF-Suite-150x100.jpeg 150w, https://somepomed.org/wp-content/uploads/2026/01/DF-Suite-768x512.jpeg 768w, https://somepomed.org/wp-content/uploads/2026/01/DF-Suite-750x500.jpeg 750w, https://somepomed.org/wp-content/uploads/2026/01/DF-Suite-627x418.jpeg 627w, https://somepomed.org/wp-content/uploads/2026/01/DF-Suite.jpeg 1536w\" sizes=\"(max-width: 1024px) 100vw, 1024px\" />\t\t\t\t\t\t\t\t</a>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a href=\"https://somepomed.org/footcademy-clinical-suites/metabolicsuite/\">\r\n\t\t\t\t\t\t\t<img width=\"1024\" height=\"683\" src=\"https://somepomed.org/wp-content/uploads/2026/01/Metabolic-Suite-1024x683.jpeg\" alt=\"\" srcset=\"https://somepomed.org/wp-content/uploads/2026/01/Metabolic-Suite-1024x683.jpeg 1024w, https://somepomed.org/wp-content/uploads/2026/01/Metabolic-Suite-300x200.jpeg 300w, https://somepomed.org/wp-content/uploads/2026/01/Metabolic-Suite-150x100.jpeg 150w, https://somepomed.org/wp-content/uploads/2026/01/Metabolic-Suite-768x512.jpeg 768w, https://somepomed.org/wp-content/uploads/2026/01/Metabolic-Suite-750x500.jpeg 750w, https://somepomed.org/wp-content/uploads/2026/01/Metabolic-Suite-627x418.jpeg 627w, https://somepomed.org/wp-content/uploads/2026/01/Metabolic-Suite.jpeg 1536w\" sizes=\"(max-width: 1024px) 100vw, 1024px\" />\t\t\t\t\t\t\t\t</a>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a href=\"https://somepomed.org/footcademy-clinical-suites/nutritionsuite/\">\r\n\t\t\t\t\t\t\t<img width=\"1024\" height=\"683\" src=\"https://somepomed.org/wp-content/uploads/2026/01/Nitrution-Suite-1024x683.jpeg\" alt=\"\" srcset=\"https://somepomed.org/wp-content/uploads/2026/01/Nitrution-Suite-1024x683.jpeg 1024w, https://somepomed.org/wp-content/uploads/2026/01/Nitrution-Suite-300x200.jpeg 300w, https://somepomed.org/wp-content/uploads/2026/01/Nitrution-Suite-150x100.jpeg 150w, https://somepomed.org/wp-content/uploads/2026/01/Nitrution-Suite-768x512.jpeg 768w, https://somepomed.org/wp-content/uploads/2026/01/Nitrution-Suite-750x500.jpeg 750w, https://somepomed.org/wp-content/uploads/2026/01/Nitrution-Suite-627x418.jpeg 627w, https://somepomed.org/wp-content/uploads/2026/01/Nitrution-Suite.jpeg 1536w\" sizes=\"(max-width: 1024px) 100vw, 1024px\" />\t\t\t\t\t\t\t\t</a>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a href=\"https://somepomed.org/footcademy-clinical-suites/orthosuite/\">\r\n\t\t\t\t\t\t\t<img width=\"1024\" height=\"683\" src=\"https://somepomed.org/wp-content/uploads/2026/01/Orthotic-Suite-1024x683.jpeg\" alt=\"\" srcset=\"https://somepomed.org/wp-content/uploads/2026/01/Orthotic-Suite-1024x683.jpeg 1024w, https://somepomed.org/wp-content/uploads/2026/01/Orthotic-Suite-300x200.jpeg 300w, https://somepomed.org/wp-content/uploads/2026/01/Orthotic-Suite-150x100.jpeg 150w, https://somepomed.org/wp-content/uploads/2026/01/Orthotic-Suite-768x512.jpeg 768w, https://somepomed.org/wp-content/uploads/2026/01/Orthotic-Suite-750x500.jpeg 750w, https://somepomed.org/wp-content/uploads/2026/01/Orthotic-Suite-627x418.jpeg 627w, https://somepomed.org/wp-content/uploads/2026/01/Orthotic-Suite.jpeg 1536w\" sizes=\"(max-width: 1024px) 100vw, 1024px\" />\t\t\t\t\t\t\t\t</a>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<a href=\"https://somepomed.org/footcademy-clinical-suites/venoussuite/\">\r\n\t\t\t\t\t\t\t<img width=\"1024\" height=\"683\" src=\"https://somepomed.org/wp-content/uploads/2026/01/Venous-and-Compression-Suite-1024x683.jpeg\" alt=\"\" srcset=\"https://somepomed.org/wp-content/uploads/2026/01/Venous-and-Compression-Suite-1024x683.jpeg 1024w, https://somepomed.org/wp-content/uploads/2026/01/Venous-and-Compression-Suite-300x200.jpeg 300w, https://somepomed.org/wp-content/uploads/2026/01/Venous-and-Compression-Suite-150x100.jpeg 150w, https://somepomed.org/wp-content/uploads/2026/01/Venous-and-Compression-Suite-768x512.jpeg 768w, https://somepomed.org/wp-content/uploads/2026/01/Venous-and-Compression-Suite-750x500.jpeg 750w, https://somepomed.org/wp-content/uploads/2026/01/Venous-and-Compression-Suite-627x418.jpeg 627w, https://somepomed.org/wp-content/uploads/2026/01/Venous-and-Compression-Suite.jpeg 1536w\" sizes=\"(max-width: 1024px) 100vw, 1024px\" />\t\t\t\t\t\t\t\t</a>"
+    },
+    "meta": {
+      "_elementor_edit_mode": "builder",
+      "_elementor_template_type": "wp-page",
+      "_elementor_data": "[{\"id\":\"c17f2f3\",\"elType\":\"section\",\"settings\":{\"layout\":\"boxed\",\"gap\":\"no\",\"padding\":{\"unit\":\"px\",\"top\":\"34\",\"right\":\"16\",\"bottom\":\"44\",\"left\":\"16\",\"isLinked\":false},\"min_height\":{\"unit\":\"vh\",\"size\":100,\"sizes\":[]}},\"elements\":[{\"id\":\"3f6a57e\",\"elType\":\"column\",\"settings\":{\"_column_size\":100,\"_inline_size\":null},\"elements\":[{\"id\":\"5446880\",\"elType\":\"widget\",\"settings\":{\"html\":\"<link rel=\\\"preconnect\\\" href=\\\"https://fonts.googleapis.com\\\"><link href=\\\"https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap\\\" rel=\\\"stylesheet\\\">\\n<style>:root{--navy:#004070;--navy3:#02162c;--amar:#faba24;--aqua:#61c2db;--vino:#780d3d}\\nbody{background:#02162c!important;font-family:'Manrope',system-ui,sans-serif}\\n.in-bg{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}\\n.in-bg .bl{position:absolute;border-radius:50%;filter:blur(74px);opacity:.44;animation:infl 13s ease-in-out infinite alternate}\\n.in-bg .b1{width:360px;height:360px;background:#1b74c5;top:-120px;left:-90px}\\n.in-bg .b2{width:300px;height:300px;background:var(--vino);bottom:-120px;right:-70px;animation-delay:3s}\\n.in-bg .b3{width:220px;height:220px;background:var(--aqua);top:38%;right:14%;opacity:.26;animation-delay:6s}\\n.in-bg .mk{position:absolute;right:-70px;top:22%;width:320px;opacity:.06;animation:ingira 60s linear infinite}\\n@keyframes infl{from{transform:translate(0,0) scale(1)}to{transform:translate(30px,-22px) scale(1.12)}}\\n@keyframes ingira{to{transform:rotate(360deg)}}\\n.in-top{position:relative;z-index:3;display:flex;align-items:center;justify-content:space-between;gap:14px;max-width:1040px;margin:0 auto;padding:4px 4px 0}\\n.in-top img.lg{height:42px}.in-top .nav{display:flex;gap:10px;align-items:center}\\n.in-top .nav a{font-size:13.5px;font-weight:700;color:#cfe0f2;padding:8px 12px;border-radius:999px}\\n.in-top .nav a.pri{background:var(--amar);color:var(--navy3);font-weight:800}.in-top .nav a:hover{color:#fff}\\n.in-hero{position:relative;z-index:2;text-align:center;max-width:760px;margin:26px auto 22px;padding:0 6px}\\n.in-hero .kick{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--amar)}\\n.in-hero .kick::before{content:\\\"\\\";width:26px;height:3px;background:var(--amar);border-radius:2px}\\n.in-hero h1{color:#fff;font-size:clamp(28px,5vw,46px);font-weight:800;letter-spacing:-.02em;margin:12px 0 0}\\n.in-hero h1 .g{background:linear-gradient(90deg,var(--amar),#ffd978,var(--amar));-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% auto;animation:insh 6s linear infinite}\\n@keyframes insh{to{background-position:200% center}}\\n.in-hero p{color:#CFE0F2;font-size:16px;line-height:1.6;max-width:58ch;margin:12px auto 0}\\n.fc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1040px;margin:0 auto;position:relative;z-index:2}\\n.fc-card{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:3/2;display:block;box-shadow:0 16px 40px rgba(0,16,44,.4);border:1px solid rgba(255,255,255,.1)}\\n.fc-card img{width:100%;height:100%;object-fit:cover;transition:.45s;display:block}\\n.fc-card:hover img{transform:scale(1.07)}\\n.fc-card::after{content:\\\"\\\";position:absolute;inset:0;background:linear-gradient(180deg,rgba(2,22,44,.12) 40%,rgba(2,22,44,.88));transition:.3s}\\n.fc-card:hover::after{background:linear-gradient(180deg,rgba(2,22,44,.05) 30%,rgba(2,22,44,.8))}\\n.fc-card .lbl{position:absolute;left:16px;right:16px;bottom:14px;z-index:2;color:#fff;font-weight:800;font-size:16.5px;line-height:1.25;display:flex;align-items:flex-end;justify-content:space-between;gap:10px;text-shadow:0 2px 10px rgba(0,0,0,.4)}\\n.fc-card .lbl .go{color:var(--amar);font-size:20px;flex:none}\\n.in-foot{position:relative;z-index:2;text-align:center;margin:34px auto 0;color:#9FB2CC;font-size:14.5px}\\n.in-foot a{color:#fff;font-weight:700}.in-foot a.wa{background:#25D366;color:#06341c;padding:8px 15px;border-radius:999px;display:inline-block;margin-top:8px}\\n@media(max-width:860px){.fc-grid{grid-template-columns:repeat(2,1fr)}.in-top .nav a:not(.pri){display:none}}\\n@media(max-width:520px){.fc-grid{grid-template-columns:1fr}}\\n@media(prefers-reduced-motion:reduce){.in-bg *,.fc-card img{animation:none!important;transition:none!important}}</style>\\n<div class=\\\"in-bg\\\"><div class=\\\"bl b1\\\"></div><div class=\\\"bl b2\\\"></div><div class=\\\"bl b3\\\"></div><img class=\\\"mk\\\" src=\\\"https://somepomed.org/wp-content/uploads/2026/11/portada2027-iso_white.png\\\" alt=\\\"\\\"></div>\\n<header class=\\\"in-top\\\"><a href=\\\"https://somepomed.org/\\\"><img class=\\\"lg\\\" src=\\\"https://somepomed.org/wp-content/uploads/2026/11/portada2027-logo_h_white.png\\\" alt=\\\"SOMEPOMED\\\"></a>\\n<nav class=\\\"nav\\\"><a href=\\\"https://somepomed.org/panel-de-control-somepomed/\\\">Panel</a><a class=\\\"pri\\\" href=\\\"https://somepomed.org/\\\">Página principal</a></nav></header>\\n<div class=\\\"in-hero\\\"><span class=\\\"kick\\\">Plataforma clínica</span><h1>Footcademy <span class=\\\"g\\\">Clinical Suites</span></h1><p>Entrenamiento clínico por áreas. Elige una suite para entrar a sus casos, protocolos y evaluaciones.</p></div>\\n<div class=\\\"fc-grid\\\"><a class=\\\"fc-card\\\" href=\\\"https://somepomed.org/footcademy-clinical-suites/arterialsuite/\\\"><img src=\\\"https://somepomed.org/wp-content/uploads/2026/01/Arterial-Suite.jpeg\\\" alt=\\\"Arterial Suite\\\" loading=\\\"lazy\\\"><span class=\\\"lbl\\\">Arterial Suite <span class=\\\"go\\\">→</span></span></a><a class=\\\"fc-card\\\" href=\\\"https://somepomed.org/footcademy-clinical-suites/burnsuite/\\\"><img src=\\\"https://somepomed.org/wp-content/uploads/2026/01/Burn-Suite.jpeg\\\" alt=\\\"Burn Suite\\\" loading=\\\"lazy\\\"><span class=\\\"lbl\\\">Burn Suite <span class=\\\"go\\\">→</span></span></a><a class=\\\"fc-card\\\" href=\\\"https://somepomed.org/footcademy-clinical-suites/diabetic-foot-suite/\\\"><img src=\\\"https://somepomed.org/wp-content/uploads/2026/01/DF-Suite.jpeg\\\" alt=\\\"Diabetic Foot Suite\\\" loading=\\\"lazy\\\"><span class=\\\"lbl\\\">Diabetic Foot Suite <span class=\\\"go\\\">→</span></span></a><a class=\\\"fc-card\\\" href=\\\"https://somepomed.org/footcademy-clinical-suites/metabolicsuite/\\\"><img src=\\\"https://somepomed.org/wp-content/uploads/2026/01/Metabolic-Suite.jpeg\\\" alt=\\\"Metabolic Suite\\\" loading=\\\"lazy\\\"><span class=\\\"lbl\\\">Metabolic Suite <span class=\\\"go\\\">→</span></span></a><a class=\\\"fc-card\\\" href=\\\"https://somepomed.org/footcademy-clinical-suites/nutritionsuite/\\\"><img src=\\\"https://somepomed.org/wp-content/uploads/2026/01/Nitrution-Suite.jpeg\\\" alt=\\\"Nutrition Suite\\\" loading=\\\"lazy\\\"><span class=\\\"lbl\\\">Nutrition Suite <span class=\\\"go\\\">→</span></span></a><a class=\\\"fc-card\\\" href=\\\"https://somepomed.org/footcademy-clinical-suites/orthosuite/\\\"><img src=\\\"https://somepomed.org/wp-content/uploads/2026/01/Orthotic-Suite-1024x683.jpeg\\\" alt=\\\"Orthotic Suite\\\" loading=\\\"lazy\\\"><span class=\\\"lbl\\\">Orthotic Suite <span class=\\\"go\\\">→</span></span></a><a class=\\\"fc-card\\\" href=\\\"https://somepomed.org/footcademy-clinical-suites/venoussuite/\\\"><img src=\\\"https://somepomed.org/wp-content/uploads/2026/01/Venous-and-Compression-Suite-1024x683.jpeg\\\" alt=\\\"Venous & Compression Suite\\\" loading=\\\"lazy\\\"><span class=\\\"lbl\\\">Venous & Compression Suite <span class=\\\"go\\\">→</span></span></a></div>\\n<div class=\\\"in-foot\\\">¿Problemas para entrar a una suite? <a class=\\\"wa\\\" href=\\\"https://wa.me/523337862598?text=Hola%2C%20necesito%20ayuda%20con%20Footcademy%20Clinical%20Suites.\\\">WhatsApp · Control escolar</a><br><br><a href=\\\"https://somepomed.org/panel-de-control-somepomed/\\\">← Volver al panel</a></div>\"},\"elements\":[],\"widgetType\":\"html\"}],\"isInner\":false}],\"isInner\":false}]"
+    }
+  }
+]
