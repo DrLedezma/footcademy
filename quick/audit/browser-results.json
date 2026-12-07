@@ -2,82 +2,82 @@
   {
     "name": "01 · inicio y privacidad: siete secciones, PDF desactivado",
     "passed": true,
-    "ms": 74
+    "ms": 58
   },
   {
     "name": "02 · dato insuficiente no produce resultado normal",
     "passed": true,
-    "ms": 76
+    "ms": 143
   },
   {
     "name": "03 · IMC con ficha compartida: 24.2",
     "passed": true,
-    "ms": 97
+    "ms": 144
   },
   {
     "name": "04 · Arterial calcula ambos lados sin mezclar",
     "passed": true,
-    "ms": 253
+    "ms": 251
   },
   {
     "name": "05 · Venosa reutiliza las presiones del lado seleccionado",
     "passed": true,
-    "ms": 413
+    "ms": 448
   },
   {
     "name": "06 · Pie diabético: un SIRS no equivale a infección grave",
     "passed": true,
-    "ms": 231
+    "ms": 248
   },
   {
     "name": "07 · Pie diabético: dos SIRS activan clasificación grave",
     "passed": true,
-    "ms": 268
+    "ms": 278
   },
   {
     "name": "08 · SINBAD de antepié sin factores: 0/6",
     "passed": true,
-    "ms": 237
+    "ms": 282
   },
   {
     "name": "09 · HbA1c 6.45 clasifica el intervalo sin huecos",
     "passed": true,
-    "ms": 232
+    "ms": 225
   },
   {
     "name": "10 · TFG renal usa ecuación central y datos compartidos",
     "passed": true,
-    "ms": 367
+    "ms": 349
   },
   {
     "name": "11 · FIB-4 por edad: mayor de 65 utiliza umbral 2",
     "passed": true,
-    "ms": 308
+    "ms": 340
   },
   {
     "name": "12 · Quemaduras adulto: 2 mL/kg/% y referencia",
     "passed": true,
-    "ms": 301
+    "ms": 615
   },
   {
     "name": "13 · Nutrición calcula 1851 kcal y meta de 84 g",
     "passed": true,
-    "ms": 210
+    "ms": 289
   },
   {
     "name": "14 · Ortesis: receta actualizada al cambiar 4 a 9 mm",
     "passed": true,
-    "ms": 568
+    "ms": 955
   },
   {
     "name": "15 · Ortesis conserva diseños independientes por pie",
     "passed": true,
-    "ms": 438
+    "ms": 641
   },
   {
     "name": "16 · PDF contiene datos y sólo las consultas seleccionadas",
     "passed": true,
-    "ms": 845
+    "ms": 1037
   },
   {
     "name": "17 · ningún dato clínico se almacena ni se envía",
@@ -87,17 +87,17 @@
   {
     "name": "18 · móvil: sin desbordamiento de página y botones accesibles",
     "passed": true,
-    "ms": 463
+    "ms": 453
   },
   {
     "name": "19 · nuevo paciente elimina todos los datos y resultados",
     "passed": true,
-    "ms": 89
+    "ms": 205
   },
   {
     "name": "20 · recargar elimina ficha y consultas de la sesión",
     "passed": true,
-    "ms": 658
+    "ms": 899
   },
   {
     "name": "21 · sin errores de JavaScript en el recorrido",
@@ -107,6 +107,6 @@
   {
     "name": "22 · distribución autónoma funciona en iframe aislado y exporta PDF",
     "passed": true,
-    "ms": 1727
+    "ms": 1861
   }
 ]
