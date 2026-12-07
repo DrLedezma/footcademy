@@ -1,5 +1,5 @@
 // Clinical rules are independent of the interface. No patient data is persisted.
-export const VERSION = '2.0.0';
+export const VERSION = '2.0.1';
 export const REVIEW_DATE = '2026-12-06';
 export const SOURCES = {
   iwgdf: {name:'IWGDF 2023 · clasificación y descarga',url:'https://iwgdfguidelines.org/wp-content/uploads/2023/07/IWGDF-Guidelines-2023.pdf'},

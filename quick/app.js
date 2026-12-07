@@ -1,4 +1,5 @@
 import {VERSION,SOURCES,CALCULATORS} from './clinical.js';
+import {burnMapHTML, burnArea, burnZoneList, usesBurnEstimate} from './burn-map.js';
 import {PDF_FONTS} from './font-data.js';
 
 const $=s=>document.querySelector(s);
@@ -71,10 +72,15 @@ function inputHTML(f,values,prefix='tool'){
 function vascularValues(){return state.values.arterial;}
 function valuesFor(suite=current,selected=state.modes[suite]){
   const v=dataFor(suite,selected);
+  if(suite==='burn' && usesBurnEstimate(v,state.patient.age))return {...v,tbsa:burnArea(v.zones)};
   if(suite==='venous'){const shared=vascularValues(),side=selected||v.side||'right';return {...v,side,acute:v[side+'Acute']??'',brachial:shared.brachial??'',ankle:shared[side+'Ankle']??'',toe:shared[side+'Toe']??''};}
   return {...v,...(suite==='metabolic'?{mode:selected}:{}),...(suite==='ortho'?{side:selected}:{})};
 }
-function calculation(suite,selected){const key=suite==='diabetic'&&selected==='sinbad'?'sinbad':suite;return CALCULATORS[key](state.patient,valuesFor(suite,selected));}
+function calculation(suite,selected){const key=suite==='diabetic'&&selected==='sinbad'?'sinbad':suite;const result=CALCULATORS[key](state.patient,valuesFor(suite,selected));
+  if(suite==='burn' && burnZoneList(state.values.burn,state.patient.age)){
+    result.rows.push(['Zonas marcadas',burnZoneList(state.values.burn,state.patient.age)],['Método de extensión',usesBurnEstimate(state.values.burn,state.patient.age)?'Regla de los nueves (adulto)':'Porcentaje introducido por el profesional']);
+  }
+  return result;}
 function snapshotInputs(suite,selected){const values=valuesFor(suite,selected);return schema(suite,selected).flatMap(f=>f.type==='checkgroup'?f.fields.map(([k,l])=>[l,values[k]?'Sí':'No']):!f.key||values[f.key]===undefined||values[f.key]===''?[]:[[f.label,f.type==='select'?(f.options.find(o=>o[0]===String(values[f.key]))?.[1]||String(values[f.key])):String(values[f.key])]]);}
 function markStale(suites=null){for(const e of Object.values(state.results))if(!suites||suites.includes(e.suite))e.stale=true;renderResult();renderReportSelection();}
 function renderPatient(){
@@ -82,18 +88,60 @@ function renderPatient(){
   $('#patient-fields').innerHTML=defs.map(f=>inputHTML(f,state.patient,'patient')).join('');
   updatePatientSummary();
 }
-function onPatientChange(e){if(!e.target.name)return;state.patient[e.target.name]=e.target.value;markStale();updatePatientSummary();}
+function onPatientChange(e){if(!e.target.name || state.patient[e.target.name]===e.target.value)return;
+  state.patient[e.target.name]=e.target.value;
+  if(current==='burn' && e.target.name==='age')syncBurnMap();
+  markStale();updatePatientSummary();}
 function updatePatientSummary(){const p=state.patient;$('#patient-summary-name').textContent=p.name||'Datos del paciente';$('#patient-summary-meta').textContent=[p.record&&`Folio ${p.record}`,p.age&&`${p.age} años`,p.weight&&`${p.weight} kg`,p.height&&`${p.height} cm`].filter(Boolean).join(' · ')||'Captura una vez y utilízalos en las siete secciones.';}
-function renderNav(){$('#suite-nav').innerHTML=Object.entries(SUITES).map(([key,s])=>`<button class="nav-item ${current===key?'active':''}" type="button" data-suite="${key}" ${current===key?'aria-current="page"':''}>${icon(key)}<span><strong>${s.name}</strong><small>${s.sub}</small></span><span class="nav-dot ${Object.values(state.results).some(e=>e.suite===key)?'used':''}"></span></button>`).join('');}
+function renderNav(){$('#suite-nav').innerHTML=Object.entries(SUITES).map(([key,s])=>`<button class="nav-item ${current===key?'active':''}" type="button" data-suite="${key}" ${current===key?'aria-current="page"':''}>${$('#covers').content.querySelector('[data-cover="'+key+'"]').outerHTML}<span><strong>${s.name}</strong><small>${s.sub}</small></span><span class="nav-dot ${Object.values(state.results).some(e=>e.suite===key)?'used':''}"></span></button>`).join('');}
 function render(){
   const s=SUITES[current];renderNav();$('#suite-kicker').textContent='HERRAMIENTA CLÍNICA';$('#suite-title').textContent=s.title;$('#suite-description').textContent=s.description;$('#section-symbol').innerHTML=icon(current);
   $('#mode-tabs').innerHTML=(s.modes||[]).map(([key,label])=>`<button type="button" class="mode-tab ${key===mode()?'active':''}" data-mode="${key}" aria-pressed="${key===mode()}">${esc(label)}</button>`).join('');
   $('#calculator-fields').innerHTML=schema().map(f=>inputHTML(f,valuesFor())).join('');
+  syncBurnMap();
   $('#calculate').innerHTML=`Calcular${icon('arrow')}`;$('#calculate').firstChild.textContent=current==='ortho'?'Preparar valoración ':current==='venous'?'Revisar perfusión ':'Calcular ';
   $('#form-error').hidden=true;
   $('#sources-content').innerHTML=s.refs.map(id=>`<a href="${SOURCES[id].url}" target="_blank" rel="noopener noreferrer">${icon('book')}<span>${SOURCES[id].name}</span><span aria-hidden="true">↗</span></a>`).join('');
   renderResult();renderReportSelection();
 }
+function syncBurnMap(){
+  const panel=$('#burn-map');
+  panel.hidden=current!=='burn';
+  if(panel.hidden){panel.replaceChildren();return;}
+  const burn=state.values.burn;
+  panel.innerHTML=burnMapHTML(burn,state.patient.age);
+  const area=$('#tool-tbsa');
+  area.readOnly=usesBurnEstimate(burn,state.patient.age) && Object.keys(burn.zones||{}).length>0;
+  area.value=usesBurnEstimate(burn,state.patient.age)?burnArea(burn.zones):(burn.tbsa??'');
+}
+function changeBurnZone(target){
+  const burn=state.values.burn;
+  const store=usesBurnEstimate(burn,state.patient.age)?'zones':'locations';
+  const zones=burn[store]??={};
+  const key=target.dataset.zone;
+  if(key in zones)delete zones[key];
+  else zones[key]=1;
+  markStale(['burn']);
+  syncBurnMap();
+  $('#burn-map').querySelector('[data-zone="'+key+'"]').focus({preventScroll:true});
+}
+$('#burn-map').addEventListener('click',event=>{
+  const zone=event.target.closest('[data-zone]');
+  if(zone)changeBurnZone(zone);
+});
+$('#burn-map').addEventListener('keydown',event=>{
+  const zone=event.target.closest('[data-zone]');
+  if(zone && ['Enter',' '].includes(event.key)){event.preventDefault();event.stopPropagation();changeBurnZone(zone);}
+});
+$('#burn-map').addEventListener('change',event=>{
+  const target=event.target,burn=state.values.burn;
+  if(target.id==='burn-area-mode')burn.areaMode=target.value;
+  else if(target.dataset.fraction)burn.zones[target.dataset.fraction]=Number(target.value);
+  else return;
+  markStale(['burn']);
+  syncBurnMap();
+  document.getElementById(target.id)?.focus({preventScroll:true});
+});
 function renderResult(){
   const entry=state.results[entryKey()],target=$('#result-content'),status=$('#result-status');
   if(!entry){status.textContent='Por calcular';status.className='result-status';target.innerHTML=`<div class="empty-result"><span class="empty-symbol">${icon(current)}</span><h3>Una consulta. Un resultado claro.</h3><p>Completa los datos necesarios y utiliza el botón de cálculo.</p><div class="shared-tag">${icon('user')}Los datos generales ya están compartidos</div></div>`;return;}
@@ -115,6 +163,12 @@ function navigate(suite){if(!SUITES[suite])return;current=suite;render();}
 function notify(message){clearTimeout(toastTimer);$('#toast').textContent=message;$('#toast').hidden=false;toastTimer=setTimeout(()=>$('#toast').hidden=true,4500);}
 function onToolChange(e){
   const el=e.target;if(!el.name)return;
+  if(el.readOnly)return;
+  if(current==='burn' && el.name==='tbsa' && usesBurnEstimate(state.values.burn,state.patient.age)){
+    state.values.burn.areaMode='manual';
+    state.values.burn.tbsa=el.value;
+    syncBurnMap();
+  }
   const values=dataFor(),value=el.type==='checkbox'?el.checked:el.value;
   if(current==='venous'&&['brachial','ankle','toe'].includes(el.name)){const side=values.side||'right';vascularValues()[el.name==='brachial'?'brachial':side+(el.name==='ankle'?'Ankle':'Toe')]=value;markStale(['arterial','venous']);}
   else {values[current==='venous'&&el.name==='acute'?(values.side||'right')+'Acute':el.name]=value;markStale(current==='arterial'?['arterial','venous']:[current]);}

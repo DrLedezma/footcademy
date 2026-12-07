@@ -64,3 +64,11 @@ La publicación exige pruebas sin fallos y comprobación del contenido realmente
 ## Instalación y mantenimiento
 
 La distribución es autónoma y no depende de servicios clínicos remotos. Las modificaciones en WordPress se limitan a las páginas de Clinical Suites. No se alteran cuentas, grupos, permisos, tema ni páginas generales. Se conserva copia previa y se registra la revisión de GitHub y la huella del archivo instalado.
+
+## Corrección visual y mapa de Quemaduras en 2.0.1
+
+El menú utiliza las siete imágenes que enlazaba la portada original de SOMEPOMED. El logotipo y las portadas están incorporados en el HTML de distribución. Abrir una sección conserva la ficha en memoria.
+
+Se recuperaron las figuras anterior y posterior de Burn Suite. El modo de localización detallada registra las regiones que selecciona el profesional y recibe una extensión clínica independiente. En adultos también se puede estimar la superficie con la regla de los nueves y ajustar la fracción afectada de cada región. En menores se solicita el porcentaje clínico con Lund–Browder por edad. El PDF identifica las zonas y el método. [American Burn Association](https://www.ameriburn.org/burn-care-team/resources/guidelines-for-burn-patient-referral)
+
+Los recorridos de navegador 23 a 25 comprueban las portadas, ambas vistas, lateralidad, fracciones, suma de toda la superficie, contenido del PDF, cambio de edad, pantalla móvil y borrado de la evaluación.

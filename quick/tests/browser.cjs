@@ -55,6 +55,64 @@ async function run(name,fn){const start=Date.now();try{await fn();results.push({
    await f.locator('[data-suite="arterial"]').click();await f.locator('#tool-brachial').fill('120');await f.locator('#tool-rightAnkle').fill('120');await f.locator('#calculate').click();assert.match(await f.locator('#result-content').innerText(),/1 · Normal/);
    const pending=p.waitForEvent('download');await f.locator('#download-pdf').click();const dl=await pending;await dl.saveAs(path.join(OUT,'iframe-qa.pdf'));assert.ok(fs.statSync(path.join(OUT,'iframe-qa.pdf')).size>1000);assert.deepEqual(err,[]);await p.screenshot({path:path.join(OUT,'iframe-desktop.png'),fullPage:true});await p.close();
  });
+ await run('23 · las siete portadas originales abren su sección y conservan la ficha',async()=>{
+   const p=await browser.newPage(); await p.goto(ROOT);
+   await p.locator('#patient-name').fill('QA PORTADAS');
+   for(const nav of await p.locator('[data-suite]').all()){
+     const suite=await nav.getAttribute('data-suite');
+     await nav.click();
+     assert.equal(await nav.getAttribute('aria-current'),'page');
+     assert.equal(await nav.locator('img').evaluate(img=>img.complete && img.naturalWidth===300),true,suite);
+     assert.equal(await p.locator('#patient-name').inputValue(),'QA PORTADAS');
+   }
+   await p.close();
+ });
+ await run('24 · mapa adulto, lateralidad, fracciones, PDF y superficie total de 100%',async()=>{
+   const p=await browser.newPage({acceptDownloads:true,viewport:{width:1440,height:1000}});await p.goto(ROOT);
+   await p.locator('#patient-age').fill('35');await p.locator('#patient-weight').fill('70');
+   await p.locator('#patient-card summary').click();await p.locator('[data-suite="burn"]').click();
+   const zone=id=>p.locator('[data-zone="'+id+'"]');
+   await zone('front-trunk').locator('rect').first().click();
+   await zone('back-armd').focus();await p.keyboard.press('Enter');
+   assert.equal(await p.locator('#tool-tbsa').inputValue(),'22.5');
+   await p.locator('#fraction-front-trunk').selectOption('0.5');
+   assert.equal(await p.locator('#tool-tbsa').inputValue(),'13.5');
+   for(const [field,value] of Object.entries({depth:'parcial',critical:'no',other:'no'}))await p.locator('#tool-'+field).selectOption(value);
+   await p.locator('#calculate').click();
+   const pending=p.waitForEvent('download');await p.locator('#download-pdf').click();
+   const pdf=path.join(OUT,'burn-map.pdf');await (await pending).saveAs(pdf);
+   const txt=execFileSync('pdftotext',[pdf,'-'],{encoding:'utf8'});
+   assert.match(txt,/Tronco · anterior/);assert.match(txt,/Brazo derecho · posterior/);assert.match(txt,/13.5%/);
+   await p.locator('#burn-map').scrollIntoViewIfNeeded();
+   await p.screenshot({path:path.join(OUT,'burn-map-desktop.png')});
+   await p.locator('[data-suite="arterial"]').click();await p.locator('[data-suite="burn"]').click();
+   assert.equal(await zone('back-armd').getAttribute('aria-pressed'),'true');
+   await p.locator('#fraction-front-trunk').selectOption('1');
+   const remaining=await p.locator('[data-zone][aria-pressed=false]').evaluateAll(els=>els.map(el=>el.dataset.zone));
+   for(const id of remaining){await zone(id).focus();await p.keyboard.press('Space');}
+   assert.equal(await p.locator('#tool-tbsa').inputValue(),'100');
+   await zone('front-perineum').focus();await p.keyboard.press('Enter');assert.equal(await p.locator('#tool-tbsa').inputValue(),'99');
+   await p.close();
+ });
+ await run('25 · mapa pediátrico detallado, cambio de edad, entrada clínica y borrado',async()=>{
+   const p=await browser.newPage({viewport:{width:390,height:844}});await p.goto(ROOT);
+   await p.locator('#patient-age').fill('40');await p.locator('[data-suite="burn"]').click();
+   await p.locator('[data-zone="front-head"] circle').click();
+   assert.equal(await p.locator('#tool-tbsa').inputValue(),'4.5');
+   await p.locator('#patient-age').fill('6');
+   assert.equal(await p.locator('#tool-tbsa').inputValue(),'');
+   assert.match(await p.locator('#burn-map').innerText(),/Lund–Browder/);
+   await p.locator('[data-zone="front-frontal_mano_d"] rect').click();
+   await p.locator('[data-zone="back-talon_i"] rect').click();
+   assert.match(await p.locator('#burn-map ul').innerText(),/Mano derecha/);
+   assert.match(await p.locator('#burn-map ul').innerText(),/Talón izquierdo/);
+   await p.locator('#tool-tbsa').fill('2.5');
+   await p.locator('[data-suite="ortho"]').click();await p.locator('[data-suite="burn"]').click();
+   assert.equal(await p.locator('#tool-tbsa').inputValue(),'2.5');
+   assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+   await p.locator('#clear-tool').click();assert.equal(await p.locator('[data-zone][aria-pressed=true]').count(),0);
+   assert.equal(await p.locator('#tool-tbsa').inputValue(),'');await p.close();
+ });
  await browser.close();fs.writeFileSync(path.join(OUT,'browser-results.json'),JSON.stringify(results,null,2));
  const failed=results.filter(r=>!r.passed);console.log(`${results.length-failed.length}/${results.length} PASSED`);if(failed.length)process.exit(1);
 })().catch(e=>{console.error(e);fs.writeFileSync(path.join(OUT,'browser-results.json'),JSON.stringify(results,null,2));process.exit(1);});

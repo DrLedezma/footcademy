@@ -1,6 +1,6 @@
 # FootCademy Clinical Suites · Consulta rápida
 
-Aplicación única, con siete secciones, ficha compartida en memoria y PDF generado en el dispositivo. Versión 2.0.0. Referencias revisadas el 6 de diciembre de 2026.
+Aplicación única, con siete secciones, ficha compartida en memoria y PDF generado en el dispositivo. Versión 2.0.1. Referencias revisadas el 6 de diciembre de 2026.
 
 ## Uso
 

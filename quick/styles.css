@@ -20,3 +20,34 @@ main{max-width:1340px;margin:auto;padding:28px 46px 20px}.privacy-note{display:f
 .card-top h2{font-size:16px}.field label{font-size:12px}.field input,.field select,.field textarea{font-size:14px}.field small{font-size:10px}.result-rows dt{font-size:11px}.result-rows dd{font-size:13px}.result-notes p{font-size:11px}.workspace-heading p{font-size:13px}.button{font-size:12px}.sources-card>p{font-size:11px}
 @media(max-width:700px){.field input,.field select,.field textarea,.patient-fields input,.patient-fields select{font-size:16px}.app-layout{grid-template-columns:minmax(0,1fr)}.patient-fields .field label{font-size:11px}}
 .field small,.patient-heading small,.result-rows dt{color:#617587}.result-notes p{color:#596f82}.patient-fields .field small{font-size:10px}.field small{font-size:11px}
+
+/* Portadas e identidad del portal de Clinical Suites de SOMEPOMED. */
+:root{--deep:#02162c;--teal:#004070}
+.app-layout{background:radial-gradient(ellipse at top right,#174364 0,transparent 44%),linear-gradient(155deg,#02162c 32%,#102946 78%,#321d38)}
+.sidebar{padding:20px 14px;background:#02162c;border-right:1px solid #274159;overflow:auto}
+.brand{margin:0 4px 18px}.brand img{width:165px;height:auto;max-height:50px;object-fit:contain}
+.nav-caption{color:#ffd36f;margin:0 0 10px;padding:0 3px;letter-spacing:.18em}
+#suite-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;align-content:start}
+.nav-item,.nav-item.active{position:relative;display:flex;flex-flow:column;align-items:stretch;gap:0;padding:0;margin:0;overflow:hidden;border:1px solid #39516a;background:#102b46;color:#fff;border-radius:10px}
+.nav-item img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain}
+.nav-item strong{font-size:12px;font-weight:650;line-height:1.25}.nav-item>span:not(.nav-dot){padding:7px 6px}
+.nav-item small,.nav-dot{display:none}.nav-item:hover{border-color:#61c2db}.nav-item.active{border-color:#faba24;box-shadow:0 0 0 1px #faba24;color:#ffdb84}
+.sidebar-bottom{padding:0}.sidebar-bottom .version{color:#b2c9dc}
+.topbar{color:white;background:transparent;border:0;height:76px}.topbar .eyebrow,.section-kicker{color:#ffd36f}.topbar p{font-size:22px;font-weight:750;letter-spacing:-.025em}.topbar .button{background:#fff}
+main{padding-top:6px}.workspace-heading h1{color:#fff}.workspace-heading p,.footer,.report-selection label{color:#d3e3f3}.mode-tab:not(.active){background:white;color:#004070}.footer{border-color:#49647c}.section-symbol{background:#143b59;color:#9cdded}
+.button.primary,.button.download{background:#faba24;color:#02162c;font-weight:750}.button.primary:hover,.button.download:hover:enabled{background:#ffd06a;color:#02162c}
+#burn-map{border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:20px}
+#burn-map h3{font-size:16px}#burn-map p,#burn-map label,#burn-map li{font-size:13px}
+#burn-map p{margin:.35rem 0 .8rem}#burn-map h4{margin:.9rem 0 .4rem}
+.burn-figures{display:flex;justify-content:center;gap:clamp(10px,5vw,40px);background:#edf4fa;border-radius:12px;margin:12px 0;padding:12px 6px}
+.burn-figures figure{margin:0;text-align:center}.burn-figures figcaption{font-size:12px;font-weight:700;margin-bottom:5px}
+.burn-figures svg{display:block;width:auto;height:248px}.burn-figures [data-zone]{cursor:pointer;fill:#a6bfce;stroke:white;stroke-width:.7}
+.burn-figures [data-zone]:hover,.burn-figures [data-zone]:focus-visible{stroke:#004070;stroke-width:1.6;outline:none}
+.burn-figures [aria-pressed=true]{fill:#b23c50}
+#burn-map select{padding:6px;border:1px solid #aabcca;border-radius:6px;color:#18364d;background:white;max-width:100%}
+#burn-area-mode{width:100%}#burn-map ul{padding:0;margin:0;list-style:none}#burn-map li{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:6px;border-bottom:1px solid var(--line);padding:6px 0}
+#burn-map .burn-total{display:flex;justify-content:space-between;align-items:center;margin:8px 0 0;color:#004070}.burn-total strong{font-size:19px}
+@media(min-width:931px){.app-layout{grid-template-columns:clamp(260px,21vw,320px) minmax(0,1fr)}}
+@media(max-width:930px){.sidebar{padding:12px 16px 0}.brand{margin:0 0 12px}.brand img{width:140px}.sidebar #suite-nav{display:flex;align-items:stretch;gap:9px;padding:2px 2px 10px}.nav-item{min-width:0;flex:0 0 108px}.nav-item strong{font-size:11px}.topbar{height:64px}.topbar p{font-size:17px}}
+@media(max-width:420px){.burn-figures svg{height:225px}.topbar{padding-inline:16px}}
+.sources-card,.sources-card .source-date{color:#c4d4e5}
