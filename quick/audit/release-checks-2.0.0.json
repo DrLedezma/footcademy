@@ -1,0 +1,29 @@
+{
+  "version": "2.0.0",
+  "reviewed_on": "2026-12-06",
+  "clinical_rule_tests": 41,
+  "browser_scenarios": 22,
+  "clinical_test_failures": 0,
+  "browser_test_failures": 0,
+  "dependency_vulnerabilities": 0,
+  "artifact_sha256": "2adf3292418262c2d378cf38669e19be82e66ad970fd311536ede4c2e11933fc",
+  "scope": "Clinical Suites y sus siete accesos; sin cambios en el resto de SOMEPOMED",
+  "publication_status": "published",
+  "github_pages_verified": true,
+  "wordpress_sandbox_pdf_verified": true,
+  "installed_pages": [
+    23289,
+    23286,
+    23284,
+    23280,
+    23272,
+    23270,
+    23263,
+    23239
+  ],
+  "homepage_unchanged": true,
+  "general_panel_unchanged": true,
+  "anonymous_access_protection_unchanged": true,
+  "wordpress_draft_removed": true,
+  "code_commit": "6e0d4af"
+}
