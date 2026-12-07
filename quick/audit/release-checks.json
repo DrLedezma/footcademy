@@ -1,0 +1,12 @@
+{
+  "version": "2.0.0",
+  "reviewed_on": "2026-12-06",
+  "clinical_rule_tests": 41,
+  "browser_scenarios": 22,
+  "clinical_test_failures": 0,
+  "browser_test_failures": 0,
+  "dependency_vulnerabilities": 0,
+  "artifact_sha256": "212cc3c69e1a2380dd7d005a0ab0703c4790b6a6242cc1e05f5e2903f188cf8c",
+  "scope": "Clinical Suites y sus siete accesos; sin cambios en el resto de SOMEPOMED",
+  "publication_status": "pending"
+}

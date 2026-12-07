@@ -1,0 +1,17 @@
+{
+  "name": "footcademy-quick",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/clinical.test.js",
+    "build": "node build.mjs",
+    "test:browser": "node tests/browser.cjs"
+  },
+  "dependencies": {
+    "jspdf": "4.2.1"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

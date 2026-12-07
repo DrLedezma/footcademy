@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="Siete herramientas de consulta clínica rápida con datos compartidos y reporte PDF local.">
+  <title>FootCademy · Clinical Suites</title>
+  <link rel="icon" href="../icons/icon-48x48.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="vendor/jspdf.umd.min.js" defer></script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#workspace">Ir a la calculadora</a>
+  <div class="app-layout">
+    <aside class="sidebar" aria-label="Clinical Suites">
+      <a class="brand" href="#diabetic" aria-label="FootCademy Clinical Suites"><span class="brand-mark" aria-hidden="true">f<span>c</span></span><span><strong>FootCademy<span class="registered">®</span></strong><small>CLINICAL SUITES</small></span></a>
+      <div class="nav-caption">CONSULTA RÁPIDA</div>
+      <nav id="suite-nav" aria-label="Secciones clínicas"></nav>
+      <div class="sidebar-bottom"><span class="small-dot"></span><span>Una evaluación, siete herramientas.</span><div class="association">SOMEPOMED</div><small>Sociedad Mexicana de Podología Médica</small><div class="version">Versión <span id="version"></span></div></div>
+    </aside>
+    <div class="main-shell">
+      <header class="topbar"><div><span class="eyebrow">TU ESPACIO CLÍNICO</span><p>Menos pasos. Más claridad.</p></div><div class="top-actions"><span class="new-badge"><span></span>Nueva versión</span><button class="button ghost" id="new-patient" type="button"></button></div></header>
+      <main id="workspace" tabindex="-1">
+        <div class="privacy-note" role="note"><span id="privacy-icon"></span><p><strong>Los datos del paciente no se guardan.</strong> Se utilizan sólo mientras esta evaluación está abierta. Descarga el PDF para conservarlos; al cerrar, recargar o iniciar otro paciente se pierden.</p></div>
+        <details class="patient-card" id="patient-card" open>
+          <summary><span class="patient-heading"><span class="avatar" id="patient-icon"></span><span><strong id="patient-summary-name">Datos del paciente</strong><small id="patient-summary-meta">Captura una vez y utilízalos en las siete secciones.</small></span></span><span class="edit-patient">Editar datos <span aria-hidden="true">⌄</span></span></summary>
+          <div class="patient-fields" id="patient-fields"></div>
+        </details>
+        <section class="workspace-heading"><div><span class="section-kicker" id="suite-kicker"></span><h1 id="suite-title"></h1><p id="suite-description"></p></div><span class="section-symbol" id="section-symbol" aria-hidden="true"></span></section>
+        <div class="mode-tabs" id="mode-tabs" aria-label="Herramientas de la sección"></div>
+        <div class="calculator-layout">
+          <section class="surface form-surface" aria-labelledby="form-title"><div class="card-top"><h2 id="form-title">Datos de la consulta</h2><span class="subtle" id="form-caption">Sólo lo necesario</span></div><form id="calculator-form" novalidate><div id="calculator-fields" class="field-grid"></div><div class="form-error" id="form-error" role="alert" hidden></div><div class="calculate-actions"><button type="button" class="button primary" id="calculate"></button><button type="button" class="button ghost" id="clear-tool">Limpiar herramienta</button></div></form></section>
+          <section class="surface result-surface" aria-labelledby="result-title" aria-live="polite"><div class="card-top"><h2 id="result-title">Resultado</h2><span class="result-status" id="result-status">Por calcular</span></div><div id="result-content"></div></section>
+        </div>
+        <details class="sources-card"><summary><span id="sources-icon"></span>Fuentes y alcance clínico<span class="source-date">Revisión: 6 dic 2026</span></summary><div id="sources-content"></div><p>Herramientas de apoyo a la consulta. Los cálculos se interpretan junto con la exploración y el contexto del paciente.</p></details>
+        <section class="report-bar" aria-label="Descargar evaluación"><div class="report-label"><span id="report-icon"></span><div><h2>Tu evaluación, lista para llevar</h2><p id="report-count">Calcula una herramienta para agregarla al PDF.</p></div></div><button class="button download" id="download-pdf" type="button" disabled></button></section>
+        <div id="report-selection" class="report-selection"></div>
+        <footer class="footer"><span>FootCademy® · SOMEPOMED</span><span>Consulta rápida · Datos sólo en esta evaluación</span></footer>
+      </main>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <dialog id="reset-dialog"><div class="dialog-icon" id="dialog-icon"></div><h2>¿Iniciar otro paciente?</h2><p>Se borrarán los datos y resultados de esta evaluación. Descarga el PDF antes de continuar si deseas conservarlos.</p><div class="dialog-actions"><button type="button" class="button ghost" id="cancel-reset">Conservar evaluación</button><button type="button" class="button primary" id="confirm-reset">Iniciar otro paciente</button></div></dialog>
+</body>
+</html>

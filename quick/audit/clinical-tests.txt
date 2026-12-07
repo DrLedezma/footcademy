@@ -1,0 +1,53 @@
+
+> footcademy-quick@2.0.0 test
+> node --test tests/clinical.test.js
+
+✔ 01 · sin datos metabólicos no produce normalidad ni riesgo bajo (2.764321ms)
+✔ 02 · HbA1c 6.45 no queda en un hueco entre umbrales (0.501194ms)
+✔ 03 · glucosa 53 activa alerta de hipoglucemia (0.25792ms)
+✔ 04 · HbA1c diagnóstica incluye necesidad de confirmación (0.321768ms)
+✔ 05 · IMC de 70 kg / 175 cm: 22.86 (0.361289ms)
+✔ 06 · bajo peso nunca devuelve IMC normal (0.284345ms)
+✔ 07 · TFG CKD-EPI 2021: varón, 60 años, Cr 1: ~86.2 (0.476254ms)
+✔ 08 · CKD-EPI adulto rechaza edad pediátrica y sexo ausente (2.703586ms)
+✔ 09 · categorías G1/G2 no diagnostican ERC (0.24481ms)
+✔ 10 · FIB-4 adapta umbral a mayores de 65 (0.681648ms)
+✔ 11 · FIB-4 advierte exactitud limitada a los 30 años (0.338889ms)
+✔ 12 · ITB conserva lado derecho e izquierdo: 0.8 y 1.1 (0.553441ms)
+✔ 13 · ITB >1.4 identifica no compresible (0.262057ms)
+✔ 14 · IDB 0.70 es anormal (0.164462ms)
+✔ 15 · sin medición arterial no se clasifica isquemia como cero (0.126859ms)
+✔ 16 · compresión: presión absoluta baja bloquea aunque ITB sea 1 (0.228427ms)
+✔ 17 · compresión mixta no genera presión automática (0.217619ms)
+✔ 18 · insuficiencia cardiaca descompensada bloquea compresión automática (0.113996ms)
+✔ 19 · sin exploración local no se descarta infección (0.188859ms)
+✔ 20 · un SIRS no convierte infección local leve en grave (0.06633ms)
+✔ 21 · dos SIRS con infección local: grave (0.045629ms)
+✔ 22 · eritema de 2 cm: moderada según tabla IWGDF/IDSA 2023 (0.064231ms)
+✔ 23 · SIRS sistémicos sin infección local no se atribuyen al pie (0.060294ms)
+✔ 24 · SINBAD: antepié, sin complicaciones, área <1: cero (0.202151ms)
+✔ 25 · SINBAD máximo: seis (0.059287ms)
+✔ 26 · adulto quemado: 70 kg × 25% × 2 = 3500 mL (0.186892ms)
+✔ 27 · quemaduras pediátricas no reciben fórmula adulta (0.086727ms)
+✔ 28 · quemadura profunda de pie pequeño: consulta inmediata (0.043658ms)
+✔ 29 · nutrición: energía y proteína no inventan macronutrientes faltantes (0.720608ms)
+✔ 30 · ERC y proteína >1.3 requieren advertencia (0.092463ms)
+✔ 31 · receta de órtesis se construye con los grosores actuales (0.363287ms)
+✔ 32 · la receta mantiene la lateralidad (0.09904ms)
+✔ 33 · pie de riesgo con herida no recibe receta convencional (0.135278ms)
+✔ 34 · niño con pie plano flexible asintomático: sin receta rutinaria (0.104644ms)
+✔ 35 · un formulario de órtesis vacío no produce un diseño normal ficticio (0.129636ms)
+✔ 36 · valores no finitos y negativos se rechazan (0.19027ms)
+✔ 37 · eritema de sólo 0.3 cm no se cuenta como el criterio >0.5 cm (0.163214ms)
+✔ 38 · no conocer peso no retrasa la referencia por quemaduras (0.614364ms)
+✔ 39 · diabetes conocida no se reclasifica como prediabetes (0.12178ms)
+✔ 40 · inestabilidad no obliga a completar SIRS antes de indicar urgencias (0.05012ms)
+✔ 41 · isquemia aguda no obliga a medir presiones para bloquear compresión (0.041938ms)
+ℹ tests 41
+ℹ suites 0
+ℹ pass 41
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 195.770928
